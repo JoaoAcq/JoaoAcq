@@ -2,6 +2,7 @@
 <p align="center"><b>Desenvolvedor Delphi | Oracle PL/SQL | Firebird</b><br>São Paulo, SP</p>
 
 <p align="center">
+  <a href="https://joaoacq.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-joaoacq.github.io-00706F?style=for-the-badge" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/jv-acquesta/"><img src="https://img.shields.io/badge/LinkedIn-jv--acquesta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:vitorjoaoacq@gmail.com"><img src="https://img.shields.io/badge/E--mail-vitorjoaoacq%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
@@ -29,13 +30,14 @@ Hoje estudo C# e .NET construindo uma API própria com Clean Architecture. Comec
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Em construção
+### Próximos projetos
 
-| Projeto | Stack |
-|---|---|
-| API REST de gestão de estoque | C#, .NET, EF Core, PostgreSQL, Docker |
-| Suíte fiscal em Delphi (API + cliente VCL) | Delphi, Horse, Firebird, DUnitX |
-| Laboratório de Oracle PL/SQL | Packages, tuning, DBMS_SCHEDULER, utPLSQL |
+| Projeto | Stack | Situação |
+|---|---|---|
+| API de gestão de estoque | C#, .NET, EF Core, PostgreSQL | Em construção |
+| Laboratório de PL/SQL | Oracle, PL/SQL, utPLSQL | Planejado |
+| API fiscal em Object Pascal | Free Pascal, Lazarus, Horse, Firebird | Planejado |
+| Radar de Notas Técnicas | Aplicação web | Planejado |
 
 ### English
 
