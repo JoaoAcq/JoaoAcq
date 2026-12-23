@@ -30,6 +30,13 @@ Hoje estudo C# e .NET construindo uma API própria com Clean Architecture. Comec
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+### No ar
+
+| Projeto | O que faz |
+|---|---|
+| [Raio-X da NF-e](https://joaoacq.github.io/raio-x-nfe/) ([código](https://github.com/JoaoAcq/raio-x-nfe)) | Confere o XML da nota no navegador e explica o que não bate |
+| [Chef IA & Cia](https://github.com/JoaoAcq/Agente_Culinario_IA) | Assistente de cozinha com três agentes, em Python e Gemini |
+
 ### Próximos projetos
 
 | Projeto | Stack | Situação |
