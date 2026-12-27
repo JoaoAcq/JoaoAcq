@@ -30,10 +30,11 @@ Hoje estudo C# e .NET construindo uma API própria com Clean Architecture. Comec
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### No ar
+### Publicados
 
 | Projeto | O que faz |
 |---|---|
+| [Radar de Notas Técnicas](https://github.com/JoaoAcq/RadarNTS) | Lê os portais da SEFAZ e monta o cronograma de cada Nota Técnica, em C#, .NET 10, Blazor e PostgreSQL |
 | [Raio-X da NF-e](https://joaoacq.github.io/raio-x-nfe/) ([código](https://github.com/JoaoAcq/raio-x-nfe)) | Confere o XML da nota no navegador e explica o que não bate |
 | [Chef IA & Cia](https://github.com/JoaoAcq/Agente_Culinario_IA) | Assistente de cozinha com três agentes, em Python e Gemini |
 
@@ -44,7 +45,6 @@ Hoje estudo C# e .NET construindo uma API própria com Clean Architecture. Comec
 | API de gestão de estoque | C#, .NET, EF Core, PostgreSQL | Em construção |
 | Laboratório de PL/SQL | Oracle, PL/SQL, utPLSQL | Planejado |
 | API fiscal em Object Pascal | Free Pascal, Lazarus, Horse, Firebird | Planejado |
-| Radar de Notas Técnicas | Aplicação web | Planejado |
 
 ### English
 
